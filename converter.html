@@ -1,0 +1,76 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <script src="https://cdn.tailwindcss.com"></script>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <title>Currency Converter</title>
+
+    
+  <style>
+    @keyframes gradientBG {
+      10% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .animated-gradient {
+      background: linear-gradient(-45deg, #d3dfce, #afdfdd, #f6c4c4, hsl(189, 89%, 49%));
+      background-size: 400% 400%;
+      animation: gradientBG 12s ease infinite;
+    }
+  </style>
+</head>
+<body class="animated-gradient min-h-screen flex items-center justify-center font-sans">
+    <div class="container bg-white shadow-2xl rounded-2xl p-8 w-full max-w-md">
+         <!-- Header -->
+        <header class="text-2xl font-bold text-center text-blue-900 mb-6">Currency Converter</header>
+        <!-- Form -->
+        <form action="#" class="space-y-6">
+            <div class="amount">
+                <p class="text-gray-700 font-medium mb-7">Enter amount</p>
+                <input class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-red-600 outline-none" type="number" value="1">
+            </div>
+                  <!-- Drop List -->
+            <div class="drop-list flex items-center justify-between gap-3">
+                  <!-- From -->
+                <div class="form w-1/2">
+                    <p class="text-gray-700 font-medium mb-2">From</p>
+
+                    <div class="select-box flex items-center border rounded-lg px-2 py-2">
+                        <img src="https://flagsapi.com/US/flat/64.png" alt="flag" class="w-6 h-6 mr-2">
+                        <select title="dallal"  class="flex-1 bg-transparent outline-none">
+                            <!-- <option value="usd">USD</option>
+                            <option value="eur">EUR</option>
+                            <option value="gbp">GBP</option> -->
+                        </select>
+                    </div>
+                </div>
+                <!-- Icon -->
+                <div class="icon flex items-center justify-center text-gray-600 text-2xl mt-6">
+                    <i class="fas fa-exchange-alt"></i>
+                </div>
+                <!-- to -->
+                 <div class="to w-1/2">
+                    <p class="text-gray-700 font-medium mb-2">To</p>
+                    <div class="select-box flex items-center border rounded-lg px-2 py-2">
+                        <img src="https://flagsapi.com/SO/flat/64.png" alt="flag" class="w-6 h-6 mr-2">
+                        <select title="dallal" class="flex-1 bg-transparent outline-none">
+                            <!-- <option value="usd">USD</option>
+                            <option value="eur">EUR</option>
+                            <option value="gbp">GBP</option> -->
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="exchange-rate text-center text-gray-600 italic">Getting exchange rate...</div>
+            <button class="w-full bg-blue-400  text-white py-3 rounded-lg font-semibold bg-sky-500 hover:bg-sky-600 transition">Get exchange rate</button>
+        </form>
+    </div>
+    
+</body>
+<script src="lastsc.js"></script>
+
+</html>
